@@ -8,7 +8,7 @@
 npm install jest konieczne poniewaz node_modules nie jest w repozytorium. Bez niego strona otworzy sie bez stylow
 
 ## Struktura projektu:
-- `index.html` - główny plik HTML
+- `public/index.html` - główny plik HTML
 
 ## uzyte klasy:
 | Element | Klasy | Po co |
