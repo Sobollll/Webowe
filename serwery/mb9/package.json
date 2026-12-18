@@ -1,8 +1,9 @@
 {
-  "name": "mb8",
+  "name": "mb9-katalog-gier",
   "version": "1.0.0",
-  "description": "1. Sklonuj repozytorium 2. Zainstaluj zależności: `npm install` 3. Uruchom serwer: `npm start`",
-  "main": "index.js",
+  "description": "Katalog gier planszowych na Bootstrapie serwowany przez Express",
+  "type": "module",
+  "main": "serwer.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node serwer.js"
